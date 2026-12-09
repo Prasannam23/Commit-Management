@@ -1,0 +1,91 @@
+/*!*************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[3]!./app/globals.css ***!
+  \*************************************************************************************************************************************************************************************************************************************************************/
+:root {
+  --bg: #0f1115;
+  --panel: #171a21;
+  --line: #2a2f3a;
+  --text: #e8eaf0;
+  --muted: #8b93a7;
+  --accent: #5b8cff;
+  --ok: #3ecf8e;
+  --bad: #ff6b6b;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+main { max-width: 860px; margin: 0 auto; padding: 40px 20px 80px; }
+h1 { font-size: 26px; margin: 0 0 4px; }
+.sub { color: var(--muted); margin: 0 0 28px; }
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 18px;
+}
+.drop {
+  border: 2px dashed var(--line);
+  border-radius: 12px;
+  padding: 48px 20px;
+  text-align: center;
+  color: var(--muted);
+  cursor: pointer;
+  transition: border-color .15s, background .15s;
+}
+.drop.over { border-color: var(--accent); background: #5b8cff12; color: var(--text); }
+.drop b { color: var(--text); }
+input, button {
+  font: inherit;
+  color: var(--text);
+  background: #0f1218;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+input[type="date"], input[type="time"] { color-scheme: dark; }
+input:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+button { cursor: pointer; background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+button.ghost { background: transparent; border-color: var(--line); color: var(--text); font-weight: 500; }
+button:disabled { opacity: .45; cursor: not-allowed; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.grow { flex: 1 1; min-width: 180px; }
+label { font-size: 13px; color: var(--muted); display: block; margin-bottom: 4px; }
+.commit {
+  display: grid;
+  grid-template-columns: 34px 1fr auto auto;
+  grid-gap: 10px;
+  gap: 10px;
+  align-items: center;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+}
+.commit:first-of-type { border-top: 0; }
+.num { color: var(--muted); font-feature-settings: "tnum"; font-variant-numeric: tabular-nums; text-align: right; }
+.msg { width: 100%; }
+.meta { grid-column: 2 / -1; color: var(--muted); font-size: 13px; }
+.meta button { background: none; border: 0; padding: 0; color: var(--accent); font-weight: 500; }
+.files { grid-column: 2 / -1; font: 12px/1.6 ui-monospace, Menlo, monospace; color: var(--muted); max-height: 160px; overflow: auto; }
+.err { color: var(--bad); margin: 10px 0 0; }
+.ok { color: var(--ok); }
+a { color: var(--accent); }
+.hint { color: var(--muted); font-size: 13px; margin: 6px 0 0; }
+@media (max-width: 640px) {
+  .commit { grid-template-columns: 28px 1fr; }
+  .commit input[type="date"], .commit input[type="time"] { grid-column: 2; }
+}
+select {
+  font: inherit;
+  color: var(--text);
+  background: #0f1218;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+.repolist { width: 100%; margin-top: 10px; padding: 4px; }
+.repolist option { padding: 6px 8px; border-radius: 6px; }
+
